@@ -28,26 +28,26 @@ The five serverless patterns for use cases that Bonner defined were:
 4. Application ecosystems.
 5. Event workflows.
 
-Use case #1: Event-driven Data Processing
+# Use case #1: Event-driven Data Processing
 One of the most common applications for serverless environments is to trigger actions after an event occurs. Bonner gave the example of an image object being added to an Amazon S3 bucket. For example, that may trigger a lambda function to run a compression task so that the image is re-archived into S3 in a standard size format.
 
 This use case style also fits well with the hybrid trend, where serverless is leveraged to perform specific functions within a wider hosted environment.
 
-#2: Serverless Web Applications
+# #2: Serverless Web Applications
 In a serverless web app, there may be a combination of running processes that determine contextual and personal elements of the user to serve content and functionality that meets the user's needs. In this use case, for example, static content might be stored in S3 to display when the application is opened in the browser.
 
 At the same time, the processing is initiated through the application's API gateway to run Lambda functions that determine the application user's context. The static content is then enhanced with more dynamic content generated through the lambda functions and stored as dynamic data in DynamoDB.
 
-#3: Mobile and Internet of Things Applications
+# #3: Mobile and Internet of Things Applications
 Like the web apps' use case, mobile and IoT applications built in a serverless environment want to decide what content to offer the user based on their context. Serverless authentication elements ensure the user — whether a human or a machine — is authorized appropriately to access information or functionality. Lambdas then perform functionality and interact with data in a DynamoDB to meet the user's needs.
 
 
-#4: Serverless Application Ecosystems
+# #4: Serverless Application Ecosystems
 In an app ecosystem, applications or workflows are created in a serverless environment and draw on a combination of AWS functionalities and products alongside third-party provider APIs.
 
 Bonner gave an example of someone telling an Amazon Echo that they were offering a presentation, that voice data, then triggering a lambda function to pass that message on to a remote team via the Slack API. Polling within the serverless environment then identifies when the team has responded and messages the Echo with the feedback.
 
-#5: Event Workflow
+# #5: Event Workflow
 Decision trees can be created in Step Functions that then align with Lambdas and AWS products to carry out workflow-branched actions (although it was confusing that Amazon Web Services were highlighting Step Functions in Australia, given it is not available there as yet).
 
 For example, using a pub/sub messaging model, it is possible to visualize and have all functions and distributed components drawn through a state machine. Users can map the customer onboarding process, entry into CRM, shopping cart ordering and order fulfillment through Step Functions and lambdas and AWS tools are automatically added to ensure the workflow can be completed.
@@ -60,5 +60,5 @@ But power users of serverless like Ben Kehoe from iRobots believe the current pr
 
 "I'm hopeful that State as-a-Service is a paradigm that can be made to work for low-level, transient state needed by FaaS in serverless architectures, whether it's through Step Functions or another service," wrote Kehoe late last year after Step Functions was first announced.
 
-Authentication Choices
+# Authentication Choices
 Within the serverless environment, it is also possible to choose a user authentication and identity management workflow best suited to the serverless design pattern and implemented use case. Authentication methods may change depending on whether several users from one organization need access with varying permission roles, whether users are predominantly customers, or whether partners have some access.
